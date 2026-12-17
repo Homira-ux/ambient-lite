@@ -16,6 +16,16 @@ ZIPのSHA-256
 2. ダウンロードしたZIPを展開せず、Minecraftインスタンスの `shaderpacks` に置きます。
 3. ビデオ設定のシェーダーパック画面で **Ambient-Lite-1.2.0.zip** を選択します。
 
+### Prism Launcherで26.4のインスタンスを新規作成する
+
+1. Prism Launcherの **起動構成を追加（Add Instance）** を開き、**カスタム（Custom）** でMinecraft **26.4** と **Fabric** を選んで作成します。動作確認に使用したFabric Loaderは **0.20.1** です。
+2. 作成したインスタンスを右クリックし、**編集 → 設定 → Java** で **Java 25** を選びます。Prism LauncherのJava自動管理を使う場合は、ランチャーの **設定 → Java** でJavaバージョンの自動検出とMojang Javaの自動ダウンロードを有効にします。 [Prism Launcher公式のJava設定ガイド](https://prismlauncher.org/wiki/getting-started/installing-java/)
+3. 作成したインスタンスの **編集 → Mod → ファイルを追加（Add File）** で、Minecraft 26.4用のFabric版IrisとSodiumのJARを追加します。 [Iris 1.12.4](https://modrinth.com/mod/iris/version/ZPKMScvh) · [Sodium 0.9.4](https://modrinth.com/mod/sodium/version/Q5eO2uNw)
+4. 同じインスタンスの **編集 → シェーダーパック（Shader Packs）→ ファイルを追加（Add File）** で、ダウンロードしたZIPを展開せずに追加します。 [Ambient Lite 1.2.0 ZIP](./Ambient-Lite-1.2.0.zip?raw=true)
+5. インスタンスを起動し、Minecraftの **設定 → ビデオ設定 → シェーダーパック** で `Ambient-Lite-1.2.0.zip` を選択して適用します。
+
+Windowsで起動時に画面が表示されない場合は、このページの「Minecraft 26.4のWindowsで画面が表示されない場合」にある設定を確認してください。
+
 ### Prism Launcherの既存インスタンスに追加する
 
 1. ゲームを終了し、Prism Launcherで対象のインスタンスを右クリックします。**編集 → バージョン**を開き、Minecraftのバージョンと使用中のModローダーを確認します。バニラのインスタンスには、同じ画面から下の表に対応するModローダーを追加できます。
