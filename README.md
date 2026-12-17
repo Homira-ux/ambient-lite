@@ -11,6 +11,10 @@ Minecraft Java Edition 1.21.1・26.4向けのIrisシェーダーパックです�
 | OpenGL | [1.2.0 ZIP][zip-120] |
 | Vulkan | [1.2.1-mc26.4 ZIP][zip-121-mc264] | 
 
+例) 
+- 1.21.1では[1.2.0 ZIP][zip-120]
+- 26.4では[1.2.1-mc26.4 ZIP][zip-121-mc264]
+
 26.4のVulkanでは1.2.0も動作確認済みです。1080pでフレーム時間のばらつきを抑えたい場合は、26.4専用の1.2.1-mc26.4を選んでください。 [変更点と1080pの実測](https://github.com/Homira-ux/ambient-lite/releases/tag/v1.2.1-mc26.4)
 
 1.2.0 ZIPのSHA-256
