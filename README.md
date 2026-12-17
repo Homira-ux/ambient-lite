@@ -6,13 +6,10 @@ Minecraft Java Edition 1.21.1・26.4向けのIrisシェーダーパックです�
 
 ワールドを開いて **F3** を押し、デバッグ画面の描画API（`OpenGL` または `Vulkan`）とMinecraftのバージョンを確認して、下の表からZIPを選んでください。Minecraft 26.4では、既定の描画APIがVulkanです。 [Minecraft 26.4公式ノート](https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4)
 
-| Minecraft Java | 描画API | 選ぶZIP | 確認状況 |
-| --- | --- | --- | --- |
-| 1.21.1 | OpenGL | [1.2.0 ZIP][zip-120] | 動作確認・1080p計測済み |
-| 26.3 | OpenGL | [1.2.0 ZIP][zip-120]を試す | 動作・性能とも未検証 |
-| 26.3 | Vulkan | 動作確認済みのZIPなし | 26.3で試す場合は、OpenGLと1.2.0の組み合わせを推奨 |
-| 26.4 | Vulkan | [1.2.1-mc26.4 ZIP][zip-121-mc264] | Windows・DXGIオンで動作確認・1080p計測済み |
-| 26.4 | OpenGL | [1.2.0 ZIP][zip-120]を試す | 検証に使ったWindows PCでは黒画面になり、動作未確認 |
+| 描画API | 選ぶZIP |
+| --- | --- |
+| OpenGL | [1.2.0 ZIP][zip-120] |
+| Vulkan | [1.2.1-mc26.4 ZIP][zip-121-mc264] | 
 
 26.4のVulkanでは1.2.0も動作確認済みです。1080pでフレーム時間のばらつきを抑えたい場合は、26.4専用の1.2.1-mc26.4を選んでください。 [変更点と1080pの実測](https://github.com/Homira-ux/ambient-lite/releases/tag/v1.2.1-mc26.4)
 
